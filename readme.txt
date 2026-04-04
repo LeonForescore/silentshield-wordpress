@@ -1,8 +1,8 @@
-=== SilentShield — Bot Protection Without CAPTCHA ===
+=== SilentShield Anti-Bot Protection ===
 Contributors: silentshield
 Tags: spam, bot protection, anti-spam, captcha, forms
 Requires at least: 5.0
-Tested up to: 6.5
+Tested up to: 6.9
 Stable tag: 1.0.0
 Requires PHP: 7.4
 License: GPLv2 or later
