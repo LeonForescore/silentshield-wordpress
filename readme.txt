@@ -3,7 +3,7 @@ Contributors: leonforescore
 Tags: spam, bot protection, anti-spam, captcha, forms
 Requires at least: 5.0
 Tested up to: 6.9
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -19,7 +19,7 @@ SilentGuard protects every form on your WordPress site from bots and spam — co
 * SilentGuard watches how each visitor fills in your forms — timing, speed, and a hidden honeypot field
 * Real humans are let through instantly with no interruption
 * Bots are blocked silently before the form sends
-* Every decision (allowed / challenged / blocked) is logged in your SilentShield dashboard
+* Every decision (allowed / challenged / blocked) is logged in your SilentGuard dashboard
 
 **Why no CAPTCHA?**
 
@@ -27,7 +27,7 @@ CAPTCHAs frustrate real users and reduce form completions. SilentGuard works in 
 
 **What you need:**
 
-A free SilentShield account and a site key. Sign up at [https://silent-shield-saa-s.replit.app/signup](https://silent-shield-saa-s.replit.app/signup).
+A free SilentGuard account and a site key. Sign up at [https://silent-shield-saa-s.replit.app/signup](https://silent-shield-saa-s.replit.app/signup).
 
 == Installation ==
 
@@ -40,7 +40,7 @@ A free SilentShield account and a site key. Sign up at [https://silent-shield-sa
 
 == Frequently Asked Questions ==
 
-= Do I need a SilentShield account? =
+= Do I need an account? =
 
 Yes — you need a free account to get a site key. Sign up at [silent-shield-saa-s.replit.app/signup](https://silent-shield-saa-s.replit.app/signup).
 
@@ -63,9 +63,12 @@ Yes. Sign up free at [silent-shield-saa-s.replit.app](https://silent-shield-saa-
 == Screenshots ==
 
 1. The SilentGuard settings page in WordPress admin — just paste your site key and save.
-2. The SilentShield dashboard showing allowed, challenged, and blocked requests in real time.
+2. The SilentGuard dashboard showing allowed, challenged, and blocked requests in real time.
 
 == Changelog ==
+
+= 1.0.3 =
+* Removed all trademark references from plugin text
 
 = 1.0.2 =
 * Renamed to SilentGuard — Bot Protection Without CAPTCHA
@@ -75,5 +78,5 @@ Yes. Sign up free at [silent-shield-saa-s.replit.app](https://silent-shield-saa-
 
 == Upgrade Notice ==
 
-= 1.0.2 =
-Renamed plugin to SilentGuard to comply with WordPress.org guidelines.
+= 1.0.3 =
+Updated plugin text for WordPress.org compliance.
