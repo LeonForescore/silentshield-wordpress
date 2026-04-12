@@ -3,8 +3,8 @@
  * Plugin Name: SilentGuard — Bot Protection Without CAPTCHA
  * Plugin URI:  https://silent-shield-saa-s.replit.app
  * Description: Protect every form on your WordPress site from bots — no CAPTCHA, invisible to real users. One site key, instant protection.
- * Version:     1.0.2
- * Author:      SilentShield
+ * Version:     1.0.3
+ * Author:      leonforescore
  * License:     GPL v2 or later
  * Text Domain: silentguard-bot-protection
  */
@@ -50,7 +50,7 @@ function silentguard_settings_page() {
             <p>
                 You need a free site key to activate.
                 <a href="<?php echo esc_url( SILENTGUARD_CDN . '/signup' ); ?>" target="_blank">
-                    Create a free account at SilentShield →
+                    Create a free account →
                 </a>
             </p>
         </div>
@@ -79,7 +79,7 @@ function silentguard_settings_page() {
                         />
                         <p class="description">
                             Found in your
-                            <a href="<?php echo esc_url( SILENTGUARD_CDN . '/sites' ); ?>" target="_blank">SilentShield dashboard</a>
+                            <a href="<?php echo esc_url( SILENTGUARD_CDN . '/sites' ); ?>" target="_blank">SilentGuard dashboard</a>
                             under your site.
                         </p>
                     </td>
